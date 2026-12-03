@@ -4,7 +4,7 @@
 
 | 자료 | 내용 |
 |---|---|
-| [PowerPoint](../portfolio/Auction-World-Portfolio.pptx) | 회색 종이 스타일의 포트폴리오 12장, 발표자 메모 포함 |
+| [PowerPoint 다운로드](https://github.com/6723300-ui/auction-world/raw/refs/heads/main/docs/portfolio/Auction-World-Portfolio.pptx) | 회색 종이 스타일의 포트폴리오 12장, 발표자 메모 포함 |
 | [화면 소개 영상](auction-world-overview.mp4) | 52초, 1920×1080, 실제 캡처와 무음 자막 |
 | [실제 거래 시연 영상](auction-world-demo.mp4) | 약 40초, 1920×1080, 커서 없는 연속 자동 조작 녹화 |
 | [전체 상품 화면](../images/catalog.png) | 분류별 4종씩 총 16종의 시연 상품 |

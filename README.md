@@ -11,7 +11,7 @@ FastAPI와 SQLite로 구현한 게임 아이템 거래소 개인 프로젝트입
 
 ![Auction World 포트폴리오 소개](docs/images/overview.png)
 
-- [포트폴리오 PowerPoint 다운로드](docs/portfolio/Auction-World-Portfolio.pptx) — 12장, 수정 가능한 PPT
+- [포트폴리오 PowerPoint 다운로드](https://github.com/6723300-ui/auction-world/raw/refs/heads/main/docs/portfolio/Auction-World-Portfolio.pptx) — 12장, 수정 가능한 PPT
 - [화면 소개 영상](docs/demo/auction-world-overview.mp4) — 52초, 1080p, 캡처와 자막
 - [실제 거래 시연 영상](docs/demo/auction-world-demo.mp4) — 약 40초, 1080p, 무음 연속 조작 녹화
 - [시연 순서와 발표 대본](docs/demo/DEMO.md)
