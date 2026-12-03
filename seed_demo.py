@@ -1,6 +1,7 @@
 from getpass import getpass
 from pwdlib import PasswordHash
 from database import get_connection,initialize_database
+from seed_market_demo import seed_market_demo
 
 def seed_demo():
     initialize_database()
@@ -47,6 +48,9 @@ def seed_demo():
                         ],
                     )
                 results.append(username + ': 생성 완료')
+
+        added = seed_market_demo()
+        results.append(f'거래소 데모 상품: {added}종 추가')
 
         for result in results:
             print(result)
